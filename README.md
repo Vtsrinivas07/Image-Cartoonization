@@ -78,17 +78,6 @@ pytest -v
 
 ---
 
-## Team & Credits
-
-Developed at **SRM University–AP** (Department of Computer Science and Engineering, April 2025) under the guidance of **Dr. Kanaparthi Suresh Kumar**:
-
-* **Tirumala Srinivas Vuriti** (`AP22110010992`)
-* **Hema Swaroop Andra** (`AP22110011030`)
-* **Aniketh Dilip** (`AP22110011031`)
-* **Umesh Chandra Kotta** (`AP22110010681`)
-
----
-
 ## License
 
 Licensed under the [MIT License](LICENSE).
